@@ -62,6 +62,9 @@ The final deliverable is an interactive Tableau dashboard that allows users to:
     ![heatmap](images/heatmap.png)
 
 * **Comprehensive Summary Table:** A detailed summary table provides a complete financial and engagement overview for each campaign, including calculated fields like ROI, ROAS, and cart abandonment rate.
+  
+    ![table](images/summary-table.png)
+    
 * **Interactive Filtering:** Users can filter the entire dashboard by marketing campaign, country, and session type to drill down into specific segments.
   
     ![filter](images/filter.png)
