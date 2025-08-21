@@ -11,7 +11,7 @@
 
 ## 🔗 Quick Links
 
-* ➡️ [**View the Interactive Dashboard on Tableau Public**]([your-link-here](https://public.tableau.com/app/profile/vytautas.tu/viz/Marketingcampaignanalytics/DB))
+* ➡️ [**View the Interactive Dashboard on Tableau Public**](https://public.tableau.com/app/profile/vytautas.tu/viz/Marketingcampaignanalytics/DB)
 * 💼 **[Explore my Full Tableau Portfolio](https://public.tableau.com/app/profile/vytautas.tu)**
 
 * 📄 [**View the Project Presentation**](presentation/ma-presentation.pdf)
@@ -64,7 +64,7 @@ The final deliverable is an interactive Tableau dashboard that allows users to:
 * **Comprehensive Summary Table:** A detailed summary table provides a complete financial and engagement overview for each campaign, including calculated fields like ROI, ROAS, and cart abandonment rate.
   
     ![table](images/summary-table.png)
-    
+
 * **Interactive Filtering:** Users can filter the entire dashboard by marketing campaign, country, and session type to drill down into specific segments.
   
     ![filter](images/filter.png)
