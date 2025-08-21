@@ -1,0 +1,6 @@
+# ignore folders
+design/
+
+
+# ignore pptx files
+*.pptx
